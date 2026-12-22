@@ -10,16 +10,19 @@
 
 The [Neon Open Source Program](https://neon.com/programs/open-source) sponsors the open source projects that developers rely on: SDKs, Postgres clients, web frameworks, programming languages, and apps that run on Neon. Neon commits a minimum of $200,000 a year to maintainers through GitHub Sponsors.
 
-If you’re building open-source tools powered by Postgres, we want to help you grow:
+This org is where we make the program's larger and monthly GitHub Sponsors payments. Smaller one-time payments come from [neon-solutions](https://github.com/neon-solutions).
 
-- ✅ **Up to $5,000 in Neon credits each year**
-- 💸 **Real cash payouts through GitHub Sponsorships**
-- 📣 **Promotional support** to help your work reach millions of developers
+If you maintain open source that developers rely on, we want to help:
+
+- **A GitHub Sponsors payment**, one-time or monthly, for a six-month term
+- **Neon credits** and an extended Free plan, for the project or anything else you build
+- **AI Gateway credits** to run agents on frontier and open models through one API
+- **A maintainer Discord**, a private channel with other maintainers and the Neon team, plus merch
 
 # Sponsored Projects
 
-<a href="https://medusajs.com/" target="_blank"><img src="logos/Medusa_logo.svg" alt="Medusa" height="50" /></a> <a href="https://docsgpt.cloud/" target="_blank"><img src="logos/docsgpt-logo.png" alt="DocsGPT" height="50" /></a> <a href="https://aitmpl.com" target="_blank"><img src="logos/aitmpl-logo.png" alt="AITMPL" height="50" /></a> <a href="https://rari.build/" target="_blank"><img src="logos/rari-logo.svg" alt="rari" height="50" /></a>
+<a href="https://github.com/alchemy-run/alchemy" target="_blank"><img src="https://github.com/alchemy-run.png?size=100" alt="Alchemy" height="50" /></a> <a href="https://github.com/AmanVarshney01/create-better-t-stack" target="_blank"><img src="https://github.com/AmanVarshney01.png?size=100" alt="Better-T-Stack" height="50" /></a> <a href="https://github.com/elysiajs/elysia" target="_blank"><img src="https://github.com/elysiajs.png?size=100" alt="Elysia" height="50" /></a> <a href="https://github.com/fallow-rs/fallow" target="_blank"><img src="https://github.com/fallow-rs.png?size=100" alt="Fallow" height="50" /></a> <a href="https://github.com/fuma-nama/fumadocs" target="_blank"><img src="https://github.com/fuma-nama.png?size=100" alt="Fumadocs" height="50" /></a> <a href="https://github.com/hey-api/hey-api" target="_blank"><img src="https://github.com/hey-api.png?size=100" alt="Hey API" height="50" /></a> <a href="https://github.com/honojs/hono" target="_blank"><img src="https://github.com/honojs.png?size=100" alt="Hono" height="50" /></a> <a href="https://github.com/mswjs/msw" target="_blank"><img src="https://github.com/mswjs.png?size=100" alt="MSW" height="50" /></a> <a href="https://github.com/brianc/node-postgres" target="_blank"><img src="https://github.com/brianc.png?size=100" alt="node-postgres" height="50" /></a> <a href="https://github.com/nodemailer/nodemailer" target="_blank"><img src="https://github.com/nodemailer.png?size=100" alt="Nodemailer" height="50" /></a> <a href="https://github.com/psycopg/psycopg" target="_blank"><img src="https://github.com/psycopg.png?size=100" alt="Psycopg" height="50" /></a> <a href="https://github.com/rust-lang" target="_blank"><img src="https://github.com/rust-lang.png?size=100" alt="Rust" height="50" /></a> <a href="https://github.com/TanStack" target="_blank"><img src="https://github.com/TanStack.png?size=100" alt="TanStack" height="50" /></a> <a href="https://github.com/tokio-rs/tokio" target="_blank"><img src="https://github.com/tokio-rs.png?size=100" alt="Tokio" height="50" /></a> <a href="https://github.com/open-circle/valibot" target="_blank"><img src="https://github.com/open-circle.png?size=100" alt="Valibot" height="50" /></a> <a href="https://github.com/pmndrs/zustand" target="_blank"><img src="https://github.com/pmndrs.png?size=100" alt="Zustand" height="50" /></a>
 
 **Apply to the program**
 
-If you would like to be sponsored by Neon, you can apply [here](https://neon.com/programs/open-source).
+If you'd like Neon to sponsor your project, you can apply [here](https://neon.com/programs/open-source#openSource-form). Your project doesn't need to run on Neon or Postgres.
