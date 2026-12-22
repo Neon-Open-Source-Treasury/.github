@@ -10,8 +10,6 @@
 
 The [Neon Open Source Program](https://neon.com/programs/open-source) sponsors the open source projects that developers rely on: SDKs, Postgres clients, web frameworks, programming languages, and apps that run on Neon. Neon commits a minimum of $200,000 a year to maintainers through GitHub Sponsors.
 
-This org is where we make the program's larger and monthly GitHub Sponsors payments. Smaller one-time payments come from [neon-solutions](https://github.com/neon-solutions).
-
 If you maintain open source that developers rely on, we want to help:
 
 - **A GitHub Sponsors payment**, one-time or monthly, for a six-month term
