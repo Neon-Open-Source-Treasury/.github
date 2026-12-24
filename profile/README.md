@@ -1,4 +1,4 @@
-[![Neon Open Source Program](https://neondatabase.wpengine.com/wp-content/uploads/2025/10/neon-open-source.jpg)](https://neon.com/programs/open-source)
+<img width="2400" height="1260" alt="image" src="https://github.com/user-attachments/assets/b44f6e9d-c647-4590-99a0-75da6e718543" />
 
 # Neon Open Source Program
 
